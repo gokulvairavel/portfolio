@@ -1,396 +1,62 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gokul Vairavel | Portfolio</title>
-<link rel="icon" type="image/png" href="images/logo gv.png">
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="index.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gokul Vairavel | Web, AI & Digital Marketing</title>
+<meta name="description" content="Gokul Vairavel — Computer Science Engineering graduate, web developer and AI-assisted application builder in Salem, Tamil Nadu. Explore projects, machine learning work and experience.">
+<meta property="og:title" content="Gokul Vairavel | Web, AI & Digital Marketing"><meta property="og:description" content="Web applications, AI-assisted prototypes, digital marketing and machine learning projects."><meta property="og:type" content="website"><meta property="og:url" content="https://gokulvairavel.github.io/portfolio/">
+<link rel="canonical" href="https://gokulvairavel.github.io/portfolio/"><link rel="icon" href="images/logo%20gv.png"><link rel="stylesheet" href="index.css">
+<script>try{const t=localStorage.getItem('gv-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="index.js" defer></script>
 </head>
 <body>
-    <!-- Header -->
-    <header id="header">
-     
-        <nav>
-  <a href="#" class="logo">Gokul<span>Vairavel</span></a>
-
-  <ul class="nav-links">
-    <li><a href="#home">Home</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#education">Education</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-
-  
-
-  <div class="hamburger">
-    <div></div>
-    <div></div>
-    <div></div>
-  </div>
-</nav>
-
-    </header>
-
-    <!-- Hero Section -->
-      <section class="hero-section">
-        <canvas id="particles-canvas" style="position:absolute;top:0;left:0;width:100%;height:100%;z-index:1;"></canvas>
-
-  <div class="hero-container">
-    <div class="hero-text">
-      <h1>Hi, I'm<br><span id="typing-text">Gokul Vairavel</span></h1>
-      <h3>Web Developer</h3>
-      <!-- <h3 id="typing-text"></h3> -->
-      <p>Specialized in Web Development.</p>
-      <div class="hero-buttons">
-        <a href="#contact" class="btn-primary">Contact Me</a>
-        <a href="images/GokulVairavel.pdf" class="btn-secondary" download>Download CV</a>
-      </div>
-    </div>
-    <div class="hero-image">
-      <img src="images/hero-bg.png" alt="Developer Illustration">
-    </div>
-  </div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="nav-shell">
+<a class="brand" href="#home" aria-label="Gokul Vairavel home"><span class="monogram">GV<span>.</span></span><span class="brand-name">Gokul Vairavel</span></a>
+<nav aria-label="Main navigation" id="nav"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#marketing">Marketing</a><a href="#contact">Contact</a></nav>
+<div class="nav-actions"><button type="button" id="theme-toggle" class="icon-button" aria-label="Switch to light theme" title="Switch theme"><span aria-hidden="true">☼</span></button><a class="button mini" href="images/GokulVairavel.pdf" download>Previous CV <span aria-hidden="true">↓</span></a><button type="button" id="menu-toggle" class="icon-button menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><span aria-hidden="true">☰</span></button></div>
+</div></header>
+<main id="main">
+<section id="home" class="hero shell">
+<div class="hero-copy">
+<p class="eyebrow"><span class="live-dot"></span> Tamil Nadu · India</p>
+<h1>Hi, I'm Gokul.<br><span class="accent">I build digital<br class="desktop"> experiences.</span></h1>
+<p class="role">Web &amp; AI-Assisted Developer · Digital Marketing</p>
+<p class="intro">Computer Science Engineering graduate creating responsive websites, business applications and AI-assisted prototypes. I also work on social media promotions and digital marketing, with an interest in machine learning and data operations.</p>
+<div class="actions"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="button secondary" href="images/GokulVairavel.pdf" download>Download previous CV <span aria-hidden="true">↓</span></a></div>
+<div class="hero-links"><a href="https://github.com/gokulvairavel" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="mailto:gokulvairavel@gmail.com">Email ↗</a><a href="https://wa.me/916383967191" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div>
+</div>
+<div class="hero-art"><div class="portrait-frame"><img src="images/gv1.JPG" alt="Portrait of Gokul Vairavel" fetchpriority="high"><div class="portrait-caption"><strong>Gokul Vairavel</strong><span>B.E. Computer Science &amp; Engineering</span></div></div><div class="float-tag">Web<br><strong>+ AI</strong></div></div>
 </section>
-
-    <!-- About Section -->
-    <section class="section" id="about">
-        <div class="section-title">
-            <h2>About Me</h2>
-        </div>
-        <div class="about-content">
-            <div class="about-text">
-                <h3>Detail-oriented and highly motivated professional</h3>
-                <p>I'm a Bachelor of Engineering graduate in Computer Science with strong analytical and communication skills. Experience in full-stack web development. I specialize in building responsive, user-friendly websites using HTML, CSS, JavaScript and PHP.</p>
-                <p>I enjoy crafting clean, efficient code and designing smooth user experiences. With skills across both front-end and back-end development, I’m capable of turning ideas into functional, dynamic web applications.</p>
-                
-                <h3 style="margin-top: 2rem;">My Skills</h3>
-                <div class="skills">
-                    <span class="skill">C Programming</span>
-                    <span class="skill">HTML</span>
-                    <span class="skill">CSS</span>
-                    <span class="skill">JavaScript</span>
-                     <span class="skill">PHP</span>
-                    <span class="skill">MS Excel</span>
-                    <span class="skill">Analytical Thinking</span>
-                    <span class="skill">Problem Solving</span>
-                </div>
-            </div>
-            <div class="about-image">
-                <img src="images/gv1.JPG" alt="Gokul Vairavel">
-            </div>
-        </div>
-    </section>
-
-    <!-- Education Section -->
-    <section class="section" id="education">
-        <div class="section-title">
-            <h2>My Education</h2>
-        </div>
-        <div class="education-container">
-            <div class="education-timeline">
-                <div class="education-item">
-                    <div class="education-content">
-                        <h3>Bachelor of Engineering (CSE)</h3>
-                        <h4>Karpagam College of Engineering</h4>
-                        <p>08/2019 - 05/2023 | Tamil Nadu</p>
-                        <p>CGPA: 8.2</p>
-                    </div>
-                </div>
-                <div class="education-item">
-                    <div class="education-content">
-                        <h3>HSLC</h3>
-                        <h4>Sree Gokulam Matric Higher Secondary School</h4>
-                        <p>06/2018 - 05/2019 | Tamil Nadu</p>
-                        <p>Percentage: 70.8%</p>
-                    </div>
-                </div>
-                <div class="education-item">
-                    <div class="education-content">
-                        <h3>SSLC</h3>
-                        <h4>ST. Michael Matric Higher Secondary School</h4>
-                        <p>06/2016 - 05/2017 | Tamil Nadu</p>
-                        <p>Percentage: 88.2%</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section class="section" id="experience">
-        <div class="section-title">
-            <h2>My Experience</h2>
-        </div>
-        <div class="experience-container">
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Cyber Security Intern</h3>
-                        <h4>Appin Technology</h4>
-                        <p>Gained foundational knowledge on protecting data and digital assets.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>IoT Intern</h3>
-                        <h4>MVN Evolution</h4>
-                        <p>Developed an understanding of data communication between devices.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Freelancer </h3>
-                        <h4>Meet milestones design pvt ltd </h4>
-                        <p> Design and Developed a website for Customer requirement</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="section" id="projects">
-        <div class="section-title">
-            <h2>My Projects</h2>
-        </div>
-         <div class="section-title">
-            <h2>Academic mini projects</h2>
-        </div>
-        <div class="projects-grid">
-           
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="images/data.avif" alt="Student Result Management System">
-                </div>
-                <div class="project-info">
-                    <h3>Student Result Management System</h3>
-                    <p>Developed a system for efficient handling and retrieval of academic results.</p>
-                    <div class="project-tags">
-                        <span class="project-tag">Database</span>
-                        <span class="project-tag">Management System</span>
-                    </div>
-                    <!-- <div class="project-links">
-                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                        <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
-                    </div> -->
-                </div>
-            </div>
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="images/cloud.avif" alt="Cloud Encryption and Decryption">
-                </div>
-                <div class="project-info">
-                    <h3>Cloud Encryption and Decryption</h3>
-                    <p>Designed a security model using protection security algorithms for cloud data.</p>
-                    <div class="project-tags">
-                        <span class="project-tag">Cloud Security</span>
-                        <span class="project-tag">Encryption</span>
-                    </div>
-                    <!-- <div class="project-links">
-                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                        <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
-                    </div> -->
-                </div>
-            </div>
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="images/wind eng.jpg" alt="Wind Energy Prediction">
-                </div>
-                <div class="project-info">
-                    <h3>Wind Energy Prediction</h3>
-                    <p>Created a predictive model based on weather conditions to forecast wind energy outputs.</p>
-                    <div class="project-tags">
-                        <span class="project-tag">Machine Learning</span>
-                        <span class="project-tag">Data Analysis</span>
-                    </div>
-                    <!-- <div class="project-links">
-                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                        <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
-                    </div> -->
-                </div>
-            </div>
-          </div>
-    </section>     
-    <!-- //////////////////////////////// -->
-        <section class="section" id="projects">
-     
-         <div class="section-title">
-            <h2>Client based projects</h2>
-        </div>
-        <div class="projects-grid">
-          
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="images/Ammasuvai logo-a.jpg" alt="E-Commerce Website">
-                </div>
-                <div class="project-info">
-                    <h3>E-Commerce Website for Ammasuvai</h3>
-                    <p>Developing an e-commerce platform with modern UI/UX design principles.</p>
-                    <div class="project-tags">
-                        <span class="project-tag">Web Development</span>
-                        <span class="project-tag">E-Commerce</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://ammasuvai.com/process/ammasuvai/index.html" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                        <!-- <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a> -->
-                    </div>
-                </div>
-            </div>
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="images/CCi Logo.png" alt="CCI Mecheri Website">
-                </div>
-                <div class="project-info">
-                    <h3>CCI COMPUTER EDUCATION</h3>
-                    <p>Design and development of a modern website for CCI COMPUTER EDUCATION organization.</p>
-                    <div class="project-tags">
-                        <span class="project-tag">Web Design</span>
-                        <span class="project-tag">Development</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://www.ccimecheri.com/" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                        <!-- <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a> -->
-                    </div>
-                </div>
-            </div>
-             <div class="project-card">
-                <div class="project-image">
-                    <img src="images/logo-bvr.jpg" alt=" BVR Logistics">
-                </div>
-                <div class="project-info">
-                    <h3>BVR Logistics</h3>
-                    <p>Design and development of a modern website for BVR Logistics.</p>
-                    <div class="project-tags">
-                        <span class="project-tag">Web Design</span>
-                        <span class="project-tag">Development</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://bvrroadlines.com/process/bvr/index.php" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                        <!-- <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a> -->
-                    </div>
-                </div>
-            </div>
-             <div class="project-card">
-                <div class="project-image">
-                    <img src="images/pg1.webp" alt="Renee Shelters">
-                </div>
-                <div class="project-info">
-                    <h3> Renee Shelters </h3>
-                    <p>Design and development of a modern website for Renee Shelters .</p>
-                    <div class="project-tags">
-                        <span class="project-tag">Web Design</span>
-                        <span class="project-tag">Development</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://reneeshelters.org/#home" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                        <!-- <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a> -->
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="section" id="contact">
-        <div class="section-title">
-            <h2>Get In Touch</h2>
-        </div>
-        <div class="contact-container">
-            <div class="contact-info">
-                <div class="contact-card">
-                    <h3>Contact Information</h3>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-phone"></i>
-                        </div>
-                        <div class="contact-text">
-                            <h4>Phone</h4>
-                            <a href="tel:6383967191">+91 6383967191</a>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="contact-text">
-                            <h4>Email</h4>
-                            <a href="mailto:gokulvairavel@gmail.com">gokulvairavel@gmail.com</a>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <div class="contact-text">
-                            <h4>Location</h4>
-                            <p>Tamil Nadu, India</p>
-                        </div>
-                    </div>
-                  
-                </div>
-                <div class="contact-card">
-                    <h3>Declaration</h3>
-                    <p>I hereby declare that the information furnished above is true and correct to the best of my knowledge and belief. I take full responsibility for the accuracy of the particulars mentioned.</p>
-                </div>
-            </div>
-            <div class="contact-form">
-                <form action="https://formsubmit.co/gokulvairavel@gmail.com" method="POST">
-  <!-- Hidden fields for better handling -->
-  <input type="hidden" name="_captcha" value="false">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_subject" value="New Message from Portfolio">
-
-  <div class="form-group">
-    <label for="name">Your Name</label>
-    <input type="text" id="name" name="name" class="form-control" required>
-  </div>
-  <div class="form-group">
-    <label for="email">Your Email</label>
-    <input type="email" id="email" name="email" class="form-control" required>
-  </div>
-  <div class="form-group">
-    <label for="subject">Subject</label>
-    <input type="text" id="subject" name="subject" class="form-control" required>
-  </div>
-  <div class="form-group">
-    <label for="message">Message</label>
-    <textarea id="message" name="message" class="form-control" required></textarea>
-  </div>
-  <button type="submit" class="submit-btn">Send Message</button>
-</form>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="footer-content">
-            <div class="logo">GV</div>
-            <div class="footer-links">
-                <a href="#home" class="footer-link">Home</a>
-                <a href="#about" class="footer-link">About</a>
-                <a href="#education" class="footer-link">Education</a>
-                <a href="#experience" class="footer-link">Experience</a>
-                <a href="#projects" class="footer-link">Projects</a>
-                <a href="#contact" class="footer-link">Contact</a>
-            </div>
-            <div class="copyright">
-                &copy; <span id="year"></span> Gokul Vairavel. All Rights Reserved.
-            </div>
-        </div>
-    </footer>
-    <script src="index.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
-
-   <!-- Back to Top Button -->
-    <a href="#" class="back-to-top" id="backToTop">
-     <img src="images/scroll-top-img.png" alt="Go to top">
-    </a>
-</body>
-</html>
+<section class="section shell" id="projects">
+<div class="section-heading"><div><p class="eyebrow">Portfolio</p><h2>Selected work<span>.</span></h2></div><p>Websites, AI-assisted builds and academic projects — from concept to usable interfaces.</p></div>
+<div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true" type="button">All projects</button><button class="filter" data-filter="app" aria-pressed="false" type="button">Applications</button><button class="filter" data-filter="client" aria-pressed="false" type="button">Client websites</button><button class="filter" data-filter="academic" aria-pressed="false" type="button">AI / Academic</button></div>
+<div class="project-grid" id="project-grid">
+<article class="project featured" data-category="app"><div class="project-art aura"><div class="art-browser"><span></span><span></span><span></span></div><div class="aura-logo">Aura<span>Femme</span></div><div class="art-sub">BEAUTY IN EVERY RITUAL</div><div class="art-line"></div><span class="art-note">Beauty &amp; lifestyle</span></div><div class="project-body"><div class="project-meta"><span>AI-assisted build</span><span class="status">Test storefront</span></div><h3>AuraFemme</h3><p>Luxury wooden combs, hand mirrors and gift sets. A customer-facing shopping experience with collections, wishlist and cash-on-delivery test checkout.</p><ul class="tags"><li>E-commerce</li><li>UI/UX</li><li>AI-assisted development</li></ul><a class="project-link" href="https://theaurafemme.blossominglaugh512.chatgpt.site/" target="_blank" rel="noopener noreferrer">View storefront <span>↗</span></a></div></article>
+<article class="project featured" data-category="app"><div class="project-art ams"><div class="art-browser"><span></span><span></span><span></span></div><div class="ams-mark">A</div><div class="ams-logo">AMS Traders</div><div class="art-sub">TRADING &amp; INVENTORY WORKSPACE</div><span class="art-note">Business application</span></div><div class="project-body"><div class="project-meta"><span>Business software</span><span class="status">Sign-in required</span></div><h3>AMS Traders</h3><p>Trading and inventory management workspace. The application is protected by sign-in; access to the internal dashboard is restricted.</p><ul class="tags"><li>Business application</li><li>Inventory</li><li>Dashboard</li></ul><a class="project-link" href="https://amstraders.kesug.com/index.php?page=dashboard" target="_blank" rel="noopener noreferrer">Open application <span>↗</span></a></div></article>
+<article class="project featured" data-category="app"><div class="project-art dusk"><div class="art-browser"><span></span><span></span><span></span></div><div class="dusk-logo">DUSKLAP</div><div class="dusk-title">After<br>Hours.</div><span class="art-note">Streetwear concept</span></div><div class="project-body"><div class="project-meta"><span>AI-assisted build</span><span class="status">Private preview</span></div><h3>DUSKLAP</h3><p>Streetwear storefront prototype featuring product discovery, category filters, fit guidance, collections and test orders without live payments.</p><ul class="tags"><li>E-commerce</li><li>Product UX</li><li>AI-assisted development</li></ul><a class="project-link" href="https://dusklap-test.harshavento.chatgpt.site/" target="_blank" rel="noopener noreferrer">View preview <span>↗</span></a></div></article>
+<article class="project" data-category="client"><div class="legacy-art"><img src="images/Ammasuvai%20logo-a.jpg" alt="Ammasuvai logo" loading="lazy"></div><div class="project-body"><div class="project-meta"><span>Client website</span></div><h3>Ammasuvai</h3><p>E-commerce website design and development for a startup.</p><ul class="tags"><li>Web development</li><li>E-commerce</li></ul><a class="project-link" href="https://ammasuvai.com/process/ammasuvai/index.html" target="_blank" rel="noopener noreferrer">View project <span>↗</span></a></div></article>
+<article class="project" data-category="client"><div class="legacy-art"><img src="images/CCi%20Logo.png" alt="CCI Computer Education logo" loading="lazy"></div><div class="project-body"><div class="project-meta"><span>Client website</span></div><h3>CCI Computer Education</h3><p>Designed and developed a website for a computer education organization.</p><ul class="tags"><li>Web design</li><li>Education</li></ul><a class="project-link" href="https://www.ccimecheri.com/" target="_blank" rel="noopener noreferrer">View project <span>↗</span></a></div></article>
+<article class="project" data-category="client"><div class="legacy-art"><img src="images/logo-bvr.jpg" alt="BVR Logistics logo" loading="lazy"></div><div class="project-body"><div class="project-meta"><span>Client website</span></div><h3>BVR Logistics</h3><p>Modern logistics website design and development.</p><ul class="tags"><li>Web development</li><li>Logistics</li></ul><a class="project-link" href="https://bvrroadlines.com/process/bvr/index.php" target="_blank" rel="noopener noreferrer">View project <span>↗</span></a></div></article>
+<article class="project" data-category="client"><div class="legacy-art"><img src="images/pg1.webp" alt="Renee Shelters project image" loading="lazy"></div><div class="project-body"><div class="project-meta"><span>Client website</span></div><h3>Renee Shelters</h3><p>Website design and development for Renee Shelters.</p><ul class="tags"><li>Web design</li><li>Development</li></ul><a class="project-link" href="https://reneeshelters.org/#home" target="_blank" rel="noopener noreferrer">View project <span>↗</span></a></div></article>
+<article class="project" data-category="academic"><div class="legacy-art academic"><img src="images/wind%20eng.jpg" alt="Wind turbines" loading="lazy"></div><div class="project-body"><div class="project-meta"><span>Academic · Machine learning</span></div><h3>Wind Energy Prediction</h3><p>Predictive model using weather conditions to forecast wind energy output.</p><ul class="tags"><li>Machine learning</li><li>Data analysis</li></ul></div></article>
+<article class="project" data-category="academic"><div class="legacy-art academic"><img src="images/data.avif" alt="Data management illustration" loading="lazy"></div><div class="project-body"><div class="project-meta"><span>Academic · Database</span></div><h3>Student Result Management</h3><p>System for efficient management and retrieval of academic results.</p><ul class="tags"><li>HTML/CSS/JS</li><li>MySQL</li></ul></div></article>
+<article class="project" data-category="academic"><div class="legacy-art academic"><img src="images/cloud.avif" alt="Cloud security illustration" loading="lazy"></div><div class="project-body"><div class="project-meta"><span>Academic · Security</span></div><h3>Cloud Encryption &amp; Decryption</h3><p>Designed a security model to protect cloud data using encryption algorithms.</p><ul class="tags"><li>Cloud security</li><li>Encryption</li></ul></div></article>
+</div>
+<p id="filter-status" class="sr-only" aria-live="polite"></p>
+</section>
+<section class="section shell" id="about">
+<div class="section-heading"><div><p class="eyebrow">About me</p><h2>Technology with purpose<span>.</span></h2></div><p>I enjoy turning ideas into practical digital experiences.</p></div>
+<div class="about-grid"><div class="about-card"><h3>Building across web, AI and data</h3><p>I am a B.E. Computer Science and Engineering graduate from Karpagam College of Engineering. My hands-on work spans responsive websites, business interfaces and AI-assisted prototyping. I enjoy breaking down requirements, refining prompts and interfaces, solving problems and continuously learning.</p><p>I'm interested in opportunities where I can apply software development, analytical thinking and attention to detail to web applications, AI-enabled products, machine learning data workflows or digital marketing.</p></div><div class="about-card"><h3>Roles I'm interested in</h3><ul class="role-list"><li>AI-Assisted Application Developer</li><li>Web / Full-Stack Developer</li><li>AI/ML Data Operations Associate</li><li>Junior Machine Learning Associate</li><li>AI Data Quality / Annotation Associate</li><li>Junior Data Analyst</li><li>Digital Marketing Associate</li></ul></div></div>
+<div class="skill-grid"><div class="skill-card"><h3>Development</h3><ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>PHP</li><li>SQL</li><li>MySQL</li><li>C</li><li>GitHub</li></ul></div><div class="skill-card"><h3>AI &amp; data</h3><ul class="tags"><li>AI-assisted prototyping</li><li>Prompt iteration</li><li>ML fundamentals</li><li>Data analysis</li><li>Pattern recognition</li></ul></div><div class="skill-card"><h3>Design &amp; tools</h3><ul class="tags"><li>Responsive UI/UX</li><li>MS Excel</li><li>MS Office</li><li>Problem solving</li><li>Critical thinking</li></ul></div><div class="skill-card"><h3>Digital marketing</h3><ul class="tags"><li>Meta Ads planning</li><li>Facebook &amp; Instagram</li><li>Canva creatives</li><li>Social media content</li><li>Lead generation forms</li></ul></div></div>
+</section>
+<section class="section shell" id="experience">
+<div class="section-heading"><div><p class="eyebrow">Background</p><h2>Experience &amp; education<span>.</span></h2></div></div>
+<div class="history-grid"><div><h3 class="history-heading">Experience</h3><div class="timeline"><article><h4>Freelance Web Developer</h4><p class="company">Meet Milestones Design Pvt. Ltd.</p><p>Designed and developed client websites based on customer requirements.</p></article><article><h4>Cyber Security Intern</h4><p class="company">Appin Technology</p><p>Gained foundational knowledge of protecting data and digital assets.</p></article><article><h4>IoT Intern</h4><p class="company">MVN Evolution</p><p>Developed an understanding of communication between connected devices.</p></article></div></div>
+<div id="education"><h3 class="history-heading">Education</h3><div class="timeline"><article><time>2019–2023</time><h4>B.E. Computer Science &amp; Engineering</h4><p>Karpagam College of Engineering, Coimbatore</p><strong>CGPA: 8.2</strong></article><article><time>2018–2019</time><h4>Higher Secondary Certificate</h4><p>Sree Gokulam Matric Hr. Sec. School, Salem</p><strong>70.8%</strong></article><article><time>2016–2017</time><h4>Secondary School Leaving Certificate</h4><p>St. Michael Matric Hr. Sec. School, Salem</p><strong>88.2%</strong></article></div></div></div>
+</section>
+<section class="section shell" id="marketing"><div class="section-heading"><div><p class="eyebrow">Digital marketing</p><h2>Connecting with audiences<span>.</span></h2></div><p>Combining creative design with clear calls to action and lead-generation planning.</p></div><div class="skill-grid"><article class="skill-card"><h3>Social media promotion</h3><p>Planned Facebook and Instagram promotional content and audience-focused messaging for educational campaigns.</p></article><article class="skill-card"><h3>Meta Ads planning</h3><p>Worked on campaign objectives, location targeting, budget planning and ad creative preparation.</p></article><article class="skill-card"><h3>Creative &amp; lead funnels</h3><p>Developed promotional posters, registration forms, QR codes and WhatsApp enquiry pathways.</p></article></div></section>
+<section class="section shell" id="contact"><div class="contact-panel"><div><p class="eyebrow">Get in touch</p><h2>Let's build<br>something useful<span>.</span></h2><p>Open to conversations about web development, AI-assisted applications, data-oriented roles and digital marketing.</p><div class="contact-links"><a href="mailto:gokulvairavel@gmail.com">gokulvairavel@gmail.com ↗</a><a href="tel:+916383967191">+91 63839 67191 ↗</a><a href="https://github.com/gokulvairavel" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://wa.me/916383967191" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div></div><form action="https://formsubmit.co/gokulvairavel@gmail.com" method="POST"><input type="hidden" name="_template" value="table"><input type="hidden" name="_subject" value="New Message from Portfolio"><label for="name">Name</label><input id="name" name="name" autocomplete="name" placeholder="Your name" required><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><label for="subject">Subject</label><input id="subject" name="subject" placeholder="How can I help?" required><label for="message">Message</label><textarea id="message" name="message" rows="4" required placeholder="Tell me about your opportunity or project"></textarea><button class="button primary" type="submit">Send message ↗</button></form></div></section>
+</main>
+<footer class="shell footer"><span>© <span id="year">2026</span> Gokul Vairavel</span><a href="#home">Back to top ↑</a></footer>
+</body></html>
